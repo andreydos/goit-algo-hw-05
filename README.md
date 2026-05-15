@@ -1,4 +1,6 @@
-# Substring search benchmark (topic 5)
+# goit-algo-hw-05
+
+Homework topic 5: substring search (Boyer-Moore, KMP, Rabin-Karp), `timeit` on two articles.
 
 ## What I did
 
